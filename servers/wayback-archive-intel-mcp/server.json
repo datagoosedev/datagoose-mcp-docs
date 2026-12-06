@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.datagoosedev/wayback-archive-intel-mcp",
+  "description": "Wayback CDX timelines, snapshot text/diffs with Common Crawl S3 fallback, and Archive.org search.",
+  "title": "Wayback Machine & Internet Archive Diff API + MCP",
+  "repository": {
+    "url": "https://github.com/datagoosedev/datagoose-mcp-docs",
+    "source": "github",
+    "id": "1482992610"
+  },
+  "version": "1.0.4",
+  "websiteUrl": "https://apify.com/data-goose/wayback-archive-intel-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/datagoosedev/datagoose-mcp-docs/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data-goose--wayback-archive-intel-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "description": "Apify API token, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.datagoosedev/us-sam-gov-contracts-grants-mcp",
+  "description": "Unified SAM.gov RFPs, USAspending awards & Grants.gov funding via REST & MCP (no API key).",
+  "title": "SAM.gov Scraper, USAspending & Grants.gov API + MCP (No Key)",
+  "repository": {
+    "url": "https://github.com/datagoosedev/datagoose-mcp-docs",
+    "source": "github",
+    "id": "1482992610"
+  },
+  "version": "1.0.3",
+  "websiteUrl": "https://apify.com/data-goose/us-sam-gov-contracts-grants-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/datagoosedev/datagoose-mcp-docs/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data-goose--us-sam-gov-contracts-grants-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "description": "Apify API token, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

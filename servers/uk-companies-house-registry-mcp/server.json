@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.datagoosedev/uk-companies-house-registry-mcp",
+  "description": "UK Companies House search, profiles, officers, and filings with per-key rate limits and BYOK.",
+  "title": "UK Companies House Registry API & MCP Server",
+  "repository": {
+    "url": "https://github.com/datagoosedev/datagoose-mcp-docs",
+    "source": "github",
+    "id": "1482992610"
+  },
+  "version": "1.0.5",
+  "websiteUrl": "https://apify.com/data-goose/uk-companies-house-registry-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/datagoosedev/datagoose-mcp-docs/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data-goose--uk-companies-house-registry-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "description": "Apify API token, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        },
+        {
+          "description": "Optional BYOK UK Companies House API key for isolated rate limits",
+          "isSecret": true,
+          "name": "X-Companies-House-API-Key"
+        }
+      ]
+    }
+  ]
+}

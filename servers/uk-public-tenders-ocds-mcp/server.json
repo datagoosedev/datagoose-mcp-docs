@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.datagoosedev/uk-public-tenders-ocds-mcp",
+  "description": "Unified UK Contracts Finder and Find a Tender OCDS procurement notices filtered by CPV and value.",
+  "title": "UK Public Tenders OCDS API & MCP",
+  "repository": {
+    "url": "https://github.com/datagoosedev/datagoose-mcp-docs",
+    "source": "github",
+    "id": "1482992610"
+  },
+  "version": "1.0.4",
+  "websiteUrl": "https://apify.com/data-goose/uk-public-tenders-ocds-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/datagoosedev/datagoose-mcp-docs/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data-goose--uk-public-tenders-ocds-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "description": "Apify API token, e.g. 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
